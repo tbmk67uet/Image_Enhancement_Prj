@@ -25,18 +25,18 @@ def plot_channels(image):
     
 
 def test():
-    image = Image.open('image_rgb/test_rgb_2.jpg').convert('RGB')
+    image = Image.open('images_rgb/test_rgb.jpg').convert('RGB')
     image = image.resize((256, 256))
-    image.save('result/cluster_enhancement_rgb_2_original.png')
+    image.save('result/cluster_enhancement_rgb_original.png')
     output = enhance_image(image)
-    output.save('result/cluster_enhancement_rgb_2_output.png')
+    output.save('result/cluster_enhancement_rgb_output.png')
     print("Enhanced image saved as 'result/cluster_enhancement_rgb_output.png'")
 
-# image = Image.open('image_rgb/test_rgb_2.jpg').convert('RGB')
+# image = Image.open('images_rgb/test_rgb.jpg').convert('RGB')
 # image = image.resize((256, 256))
 # output = enhance_image(image)
 # plt.figure(1)
 # plot_channels(np.array(image))
 # plt.figure(2)
 # plot_channels(np.array(output))
-# plt.show()
+# plt.show()()
